@@ -1,0 +1,5 @@
+=== Run Completed Successfully ===
+https://dagshub.com/millkywaay/mlsystem-heart-disease
+View run at: mlflow-artifacts:/2a1d6d6c42ba4d3cb066bbed268fa2bb/1421c29d94e54bcc97392a6cdaa87905/artifacts
+🏃 View run Optimized_SVC_Model at: https://dagshub.com/millkywaay/mlsystem-heart-disease.mlflow/#/experiments/1/runs/1421c29d94e54bcc97392a6cdaa87905
+🧪 View experiment at: https://dagshub.com/millkywaay/mlsystem-heart-disease.mlflow/#/experiments/1pip
